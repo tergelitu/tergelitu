@@ -26,7 +26,9 @@ jobs:
       - name: languages card
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/langs.py ${{ github.repository_owner }} dist/langs.svg
+        run: |
+          python scripts/langs.py ${{ github.repository_owner }} /tmp/langs.svg
+          sudo cp /tmp/langs.svg dist/langs.svg
 
       - name: publish to output branch
         uses: crazy-max/ghaction-github-pages@v4
