@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 262" width="780" height="262" font-family="'Geist Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+<defs><filter id="g" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><pattern id="s" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1.2" fill="#000" fill-opacity=".35"/></pattern></defs>
+<rect x="1" y="1" width="778" height="260" rx="10" fill="#0B0F0E" stroke="#1C2623" stroke-width="1.5"/>
+<text x="40" y="48" font-size="13" letter-spacing="3" fill="#7CF5C4">LANGUAGES</text>
+<text x="740" y="48" font-size="12" letter-spacing="1.5" text-anchor="end" fill="#6B7A74">8 detected · public repos</text>
+<g filter="url(#g)">
+<rect x="40.0" y="70" width="0" height="10" fill="#7CF5C4"><animate attributeName="width" from="0" to="659.8" begin="0.20s" dur="0.6s" fill="freeze"/></rect>
+<rect x="701.8" y="70" width="0" height="10" fill="#5FE3FF"><animate attributeName="width" from="0" to="24.8" begin="0.35s" dur="0.6s" fill="freeze"/></rect>
+<rect x="728.7" y="70" width="0" height="10" fill="#F5B84B"><animate attributeName="width" from="0" to="7.8" begin="0.50s" dur="0.6s" fill="freeze"/></rect>
+<rect x="738.5" y="70" width="0" height="10" fill="#B48CFF"><animate attributeName="width" from="0" to="1.0" begin="0.65s" dur="0.6s" fill="freeze"/></rect>
+<rect x="739.1" y="70" width="0" height="10" fill="#FF7AA8"><animate attributeName="width" from="0" to="1.0" begin="0.80s" dur="0.6s" fill="freeze"/></rect>
+<rect x="739.6" y="70" width="0" height="10" fill="#5B8DEF"><animate attributeName="width" from="0" to="1.0" begin="0.95s" dur="0.6s" fill="freeze"/></rect>
+<rect x="739.9" y="70" width="0" height="10" fill="#E8FFF6"><animate attributeName="width" from="0" to="1.0" begin="1.10s" dur="0.6s" fill="freeze"/></rect>
+<rect x="740.0" y="70" width="0" height="10" fill="#6B7A74"><animate attributeName="width" from="0" to="1.0" begin="1.25s" dur="0.6s" fill="freeze"/></rect>
+</g>
+<g opacity="0"><set attributeName="opacity" to="1" begin="0.40s" fill="freeze"/><circle cx="45" cy="114" r="4.5" fill="#7CF5C4"/><text x="60" y="118" font-size="14" fill="#C9D4CF">Jupyter Notebook</text><text x="370" y="118" font-size="14" text-anchor="end" fill="#6B7A74">94.5%</text></g>
+<g opacity="0"><set attributeName="opacity" to="1" begin="0.52s" fill="freeze"/><circle cx="405" cy="114" r="4.5" fill="#5FE3FF"/><text x="420" y="118" font-size="14" fill="#C9D4CF">TypeScript</text><text x="730" y="118" font-size="14" text-anchor="end" fill="#6B7A74">3.8%</text></g>
+<g opacity="0"><set attributeName="opacity" to="1" begin="0.64s" fill="freeze"/><circle cx="45" cy="142" r="4.5" fill="#F5B84B"/><text x="60" y="146" font-size="14" fill="#C9D4CF">Python</text><text x="370" y="146" font-size="14" text-anchor="end" fill="#6B7A74">1.4%</text></g>
+<g opacity="0"><set attributeName="opacity" to="1" begin="0.76s" fill="freeze"/><circle cx="405" cy="142" r="4.5" fill="#B48CFF"/><text x="420" y="146" font-size="14" fill="#C9D4CF">HTML</text><text x="730" y="146" font-size="14" text-anchor="end" fill="#6B7A74">0.1%</text></g>
+<g opacity="0"><set attributeName="opacity" to="1" begin="0.88s" fill="freeze"/><circle cx="45" cy="170" r="4.5" fill="#FF7AA8"/><text x="60" y="174" font-size="14" fill="#C9D4CF">CSS</text><text x="370" y="174" font-size="14" text-anchor="end" fill="#6B7A74">0.1%</text></g>
+<g opacity="0"><set attributeName="opacity" to="1" begin="1.00s" fill="freeze"/><circle cx="405" cy="170" r="4.5" fill="#5B8DEF"/><text x="420" y="174" font-size="14" fill="#C9D4CF">PLpgSQL</text><text x="730" y="174" font-size="14" text-anchor="end" fill="#6B7A74">0.1%</text></g>
+<g opacity="0"><set attributeName="opacity" to="1" begin="1.12s" fill="freeze"/><circle cx="45" cy="198" r="4.5" fill="#E8FFF6"/><text x="60" y="202" font-size="14" fill="#C9D4CF">JavaScript</text><text x="370" y="202" font-size="14" text-anchor="end" fill="#6B7A74">0.0%</text></g>
+<g opacity="0"><set attributeName="opacity" to="1" begin="1.24s" fill="freeze"/><circle cx="405" cy="198" r="4.5" fill="#6B7A74"/><text x="420" y="202" font-size="14" fill="#C9D4CF">Other</text><text x="730" y="202" font-size="14" text-anchor="end" fill="#6B7A74">0.0%</text></g>
+<rect width="780" height="262" fill="url(#s)" rx="10"/>
+<rect x="0" y="-30" width="780" height="30" fill="#7CF5C4" fill-opacity=".05"><animate attributeName="y" values="-30;262" dur="4s" repeatCount="indefinite"/></rect>
+</svg>
